@@ -1,0 +1,8 @@
+<div class="container">
+  <h2>Integrantes del gupo 1 (Componente reutilizable)</h2>
+
+  <div class="user-grid">
+    <app-user-card-custom *ngFor="let user of users" [name]="user.name" [email]="user.email">
+    </app-user-card-custom>
+  </div>
+</div>
